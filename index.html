@@ -10,52 +10,52 @@
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}a{color:inherit}button,input,textarea,select{font:inherit}button{cursor:pointer;border:1px solid var(--gold);border-radius:10px;background:var(--gold);color:#211a10;padding:10px 15px;font-weight:700}button.secondary{background:transparent;color:var(--gold)}button.danger{border-color:#874c4c;background:#713c3c;color:white}button:disabled{opacity:.45;cursor:not-allowed}input,textarea,select{width:100%;background:#101015;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:11px}textarea{min-height:100px;resize:vertical}label{display:block;color:var(--muted);font-size:13px;margin:12px 0 6px}.shell{max-width:1160px;margin:auto;padding:0 18px}.top{position:sticky;top:0;z-index:5;background:#101014ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.bar{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{color:var(--gold);font:700 23px Georgia;letter-spacing:3px;text-decoration:none}.nav{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.nav a,.nav button{font-size:13px;padding:8px 10px;text-decoration:none;border:0;background:none;color:var(--muted);border-radius:8px}.nav a.active,.nav a:hover{background:var(--panel2);color:var(--gold)}.hamb{display:none}.hero{padding:54px 0 35px;display:grid;grid-template-columns:1.3fr .7fr;gap:25px;align-items:center}.eyebrow{color:var(--gold);letter-spacing:2px;text-transform:uppercase;font-size:12px}.hero h1{font:400 clamp(38px,6vw,68px)/1.06 Georgia;margin:12px 0}.hero p,.muted{color:var(--muted)}.hero-box,.card,.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}.hero-box{padding:28px}.hero-box strong{display:block;color:var(--gold);font:36px Georgia}.section-head{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:28px 0 15px}.section-head h2{font:28px Georgia;margin:0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px}.card h3{margin:5px 0 8px}.price{color:var(--gold);font-weight:700}.tag{display:inline-block;border:1px solid var(--line);border-radius:30px;padding:3px 9px;color:var(--muted);font-size:12px}.page{padding:30px 0 65px;min-height:65vh}.page h1{font:38px Georgia;margin:0 0 8px}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.field.full{grid-column:1/-1}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}.notice{padding:12px 14px;border-left:3px solid var(--gold);background:#24221d;color:#d6c9ad;border-radius:6px;margin:14px 0}.status{padding:10px 12px;border-radius:8px;margin:12px 0;background:#23232b;color:var(--gold)}.status.error{color:var(--red)}.status.ok{color:var(--green)}.hidden{display:none!important}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.tabs button{font-size:13px}.row{display:flex;justify-content:space-between;gap:10px;align-items:center;border-bottom:1px solid var(--line);padding:12px 0}.row:last-child{border:0}.empty{padding:30px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:12px}.foot{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:13px}.mobile-menu{display:none}
 @media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:35px}.nav{display:none;position:absolute;top:68px;left:0;right:0;background:#15151b;border-bottom:1px solid var(--line);padding:12px 18px;flex-direction:column;align-items:stretch}.nav.open{display:flex}.nav a{text-align:left;padding:12px}.hamb{display:block}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.section-head{align-items:flex-start;flex-direction:column}}
 
-/* Xing Fu premium dancer loader */
+/* Xing Fu multi-routine animated dancer loader */
 #xf-loader{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 42%,#292219 0%,#121116 48%,#09090c 100%);opacity:1;visibility:visible;transition:opacity .55s ease,visibility .55s ease}
 #xf-loader.xf-loaded{opacity:0;visibility:hidden;pointer-events:none}
 .xf-loader-inner{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;padding:24px}
-.xf-dancer{width:min(190px,48vw);height:auto;overflow:visible;filter:drop-shadow(0 0 18px #d5a84c55)}
-.xf-dancer .dance-body{transform-origin:100px 108px;animation:xf-sway 1.15s ease-in-out infinite}
-.xf-dancer .dance-arm-left{transform-origin:84px 76px;animation:xf-arm-left .85s ease-in-out infinite alternate}
-.xf-dancer .dance-arm-right{transform-origin:116px 76px;animation:xf-arm-right .9s ease-in-out infinite alternate}
-.xf-dancer .dance-leg-left{transform-origin:94px 143px;animation:xf-leg-left .8s ease-in-out infinite alternate}
-.xf-dancer .dance-leg-right{transform-origin:106px 143px;animation:xf-leg-right .8s ease-in-out infinite alternate}
-.xf-loader-brand{font:700 22px Georgia,serif;letter-spacing:5px;color:#e4bd70}
+.xf-dancer{width:min(230px,58vw);height:auto;overflow:visible;filter:drop-shadow(0 0 22px #d5a84c77);transform-origin:50% 85%;animation:xf-bounce .48s ease-in-out infinite alternate}
+.xf-dancer .torso{transform-box:view-box;transform-origin:100px 100px;animation:xf-groove .8s ease-in-out infinite alternate}
+.xf-dancer .armL{transform-box:view-box;transform-origin:88px 66px;animation:xf-waveL .55s ease-in-out infinite alternate}
+.xf-dancer .armR{transform-box:view-box;transform-origin:112px 66px;animation:xf-waveR .62s ease-in-out infinite alternate}
+.xf-dancer .legL{transform-box:view-box;transform-origin:94px 145px;animation:xf-kickL .5s ease-in-out infinite alternate}
+.xf-dancer .legR{transform-box:view-box;transform-origin:106px 145px;animation:xf-kickR .5s ease-in-out infinite alternate}
+.xf-dancer .skirt{transform-box:view-box;transform-origin:100px 115px;animation:xf-skirt .45s ease-in-out infinite alternate}
+.xf-dancer .head{transform-box:view-box;transform-origin:100px 37px;animation:xf-head .7s ease-in-out infinite alternate}
+.xf-loader-brand{font:700 23px Georgia,serif;letter-spacing:5px;color:#e4bd70}
 .xf-loader-caption{font:12px system-ui,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#c9b88f}
 .xf-loader-dots:after{content:"";display:inline-block;width:22px;text-align:left;animation:xf-dots 1.2s steps(4,end) infinite}
-@keyframes xf-sway{0%,100%{transform:rotate(-4deg) translateY(0)}50%{transform:rotate(4deg) translateY(-3px)}}
-@keyframes xf-arm-left{from{transform:rotate(-18deg)}to{transform:rotate(24deg)}}
-@keyframes xf-arm-right{from{transform:rotate(22deg)}to{transform:rotate(-22deg)}}
-@keyframes xf-leg-left{from{transform:rotate(-10deg)}to{transform:rotate(15deg)}}
-@keyframes xf-leg-right{from{transform:rotate(12deg)}to{transform:rotate(-14deg)}}
+@keyframes xf-bounce{from{transform:translateY(0) rotate(-3deg)}to{transform:translateY(-13px) rotate(3deg)}}
+@keyframes xf-groove{from{transform:rotate(-9deg) translateX(-3px)}to{transform:rotate(9deg) translateX(3px)}}
+@keyframes xf-waveL{from{transform:rotate(38deg)}to{transform:rotate(-70deg)}}
+@keyframes xf-waveR{from{transform:rotate(-38deg)}to{transform:rotate(72deg)}}
+@keyframes xf-kickL{from{transform:rotate(-32deg)}to{transform:rotate(28deg)}}
+@keyframes xf-kickR{from{transform:rotate(28deg)}to{transform:rotate(-32deg)}}
+@keyframes xf-skirt{from{transform:rotate(-13deg) scaleX(.94)}to{transform:rotate(13deg) scaleX(1.06)}}
+@keyframes xf-head{from{transform:rotate(-12deg)}to{transform:rotate(12deg)}}
+/* Five distinct choreographies; a fresh routine is selected on every page load. */
+.xf-dancer.dance-1 .armL{animation-name:xf-waveL}.xf-dancer.dance-1 .armR{animation-name:xf-waveR}
+.xf-dancer.dance-2{animation-duration:.36s}.xf-dancer.dance-2 .armL{animation-name:xf-flossL;animation-duration:.42s}.xf-dancer.dance-2 .armR{animation-name:xf-flossR;animation-duration:.42s}.xf-dancer.dance-2 .legL{animation-name:xf-step;animation-duration:.36s}.xf-dancer.dance-2 .legR{animation-name:xf-step;animation-duration:.36s;animation-direction:alternate-reverse}
+.xf-dancer.dance-3 .torso{animation-name:xf-salsa;animation-duration:.45s}.xf-dancer.dance-3 .armL{animation-name:xf-salsaArm;animation-duration:.55s}.xf-dancer.dance-3 .armR{animation-name:xf-salsaArm;animation-duration:.55s;animation-direction:alternate-reverse}.xf-dancer.dance-3 .legL,.xf-dancer.dance-3 .legR{animation-name:xf-tap;animation-duration:.4s}
+.xf-dancer.dance-4 .torso{animation-name:xf-spin;animation-duration:1s}.xf-dancer.dance-4 .armL,.xf-dancer.dance-4 .armR{animation-name:xf-openClose;animation-duration:.8s}.xf-dancer.dance-4 .legL{animation-name:xf-kickL;animation-duration:.42s}.xf-dancer.dance-4 .legR{animation-name:xf-kickR;animation-duration:.42s}
+.xf-dancer.dance-5 .torso{animation-name:xf-bop;animation-duration:.5s}.xf-dancer.dance-5 .armL{animation-name:xf-discoL;animation-duration:.65s}.xf-dancer.dance-5 .armR{animation-name:xf-discoR;animation-duration:.65s}.xf-dancer.dance-5 .legL,.xf-dancer.dance-5 .legR{animation-name:xf-march;animation-duration:.48s}
+@keyframes xf-flossL{from{transform:rotate(-75deg)}to{transform:rotate(65deg)}}@keyframes xf-flossR{from{transform:rotate(75deg)}to{transform:rotate(-65deg)}}
+@keyframes xf-step{from{transform:rotate(-38deg)}to{transform:rotate(38deg)}}@keyframes xf-salsa{from{transform:rotate(-16deg) translateX(-5px)}to{transform:rotate(16deg) translateX(5px)}}@keyframes xf-salsaArm{from{transform:rotate(-95deg)}to{transform:rotate(30deg)}}@keyframes xf-tap{from{transform:rotate(-22deg)}to{transform:rotate(45deg)}}@keyframes xf-spin{from{transform:rotate(-16deg)}to{transform:rotate(16deg)}}@keyframes xf-openClose{from{transform:rotate(-100deg)}to{transform:rotate(65deg)}}@keyframes xf-bop{from{transform:rotate(-12deg) translateY(3px)}to{transform:rotate(12deg) translateY(-4px)}}@keyframes xf-discoL{from{transform:rotate(-110deg)}to{transform:rotate(15deg)}}@keyframes xf-discoR{from{transform:rotate(110deg)}to{transform:rotate(-15deg)}}@keyframes xf-march{from{transform:rotate(-35deg)}to{transform:rotate(35deg)}}
 @keyframes xf-dots{0%{content:""}25%{content:"."}50%{content:".."}75%,100%{content:"..."}}
 @media(prefers-reduced-motion:reduce){.xf-dancer *,#xf-loader{animation:none!important;transition:none!important}}
-
 </style>
 </head>
 <body>
 
-<div id="xf-loader" role="status" aria-live="polite" aria-label="Loading Xing Fu">
- <div class="xf-loader-inner">
-  <svg class="xf-dancer" viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-   <defs><linearGradient id="xfGold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0b5"/><stop offset=".48" stop-color="#e4bd70"/><stop offset="1" stop-color="#a8752d"/></linearGradient></defs>
-   <circle cx="100" cy="35" r="13" fill="url(#xfGold)"/>
-   <g class="dance-body">
-    <path d="M91 51 Q100 45 109 52 L116 91 Q108 101 100 101 Q91 98 84 91Z" fill="url(#xfGold)"/>
-    <path d="M87 89 Q100 96 114 88 Q128 118 147 151 Q120 166 100 151 Q78 167 53 151 Q73 118 87 89Z" fill="url(#xfGold)" opacity=".95"/>
-    <path d="M89 55 Q78 62 68 82" fill="none" stroke="#f7df9b" stroke-width="8" stroke-linecap="round" class="dance-arm-left"/>
-    <path d="M110 55 Q126 48 139 65" fill="none" stroke="#f7df9b" stroke-width="8" stroke-linecap="round" class="dance-arm-right"/>
-    <path d="M94 145 L78 190" fill="none" stroke="#e4bd70" stroke-width="9" stroke-linecap="round" class="dance-leg-left"/>
-    <path d="M106 145 L126 188" fill="none" stroke="#e4bd70" stroke-width="9" stroke-linecap="round" class="dance-leg-right"/>
-    <path d="M72 191 L62 193 M128 189 L140 192" stroke="#fff0b5" stroke-width="5" stroke-linecap="round"/>
-   </g>
-   <circle cx="100" cy="35" r="18" fill="none" stroke="#e4bd70" stroke-opacity=".35" stroke-width="1.5"/>
-   <path d="M30 177 Q100 199 170 177" fill="none" stroke="#e4bd70" stroke-opacity=".35" stroke-width="1.5" stroke-linecap="round"/>
-  </svg>
-  <div class="xf-loader-brand">XING FU</div>
-  <div class="xf-loader-caption xf-loader-dots">Preparing your experience</div>
- </div>
-</div>
+<div id="xf-loader" role="status" aria-live="polite" aria-label="Loading Xing Fu"><div class="xf-loader-inner">
+<svg class="xf-dancer" id="xf-dancer" viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs><linearGradient id="xfGold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0b5"/><stop offset=".48" stop-color="#e4bd70"/><stop offset="1" stop-color="#a8752d"/></linearGradient></defs>
+<g class="head"><circle cx="100" cy="35" r="14" fill="url(#xfGold)"/><path d="M87 31 Q88 13 103 18 Q117 20 114 37 Q107 27 96 28Z" fill="#3b2416"/></g>
+<g class="torso"><path d="M91 51 Q100 45 109 52 L116 108 Q100 119 84 108Z" fill="url(#xfGold)"/><path class="skirt" d="M86 99 Q100 107 114 99 Q130 133 153 157 Q123 174 100 155 Q77 174 47 157 Q71 133 86 99Z" fill="url(#xfGold)"/></g>
+<path class="armL" d="M90 57 Q75 65 66 89" fill="none" stroke="#f7df9b" stroke-width="10" stroke-linecap="round"/><path class="armR" d="M110 57 Q126 65 135 89" fill="none" stroke="#f7df9b" stroke-width="10" stroke-linecap="round"/>
+<path class="legL" d="M91 151 L76 198" fill="none" stroke="#e4bd70" stroke-width="11" stroke-linecap="round"/><path class="legR" d="M109 151 L124 198" fill="none" stroke="#e4bd70" stroke-width="11" stroke-linecap="round"/>
+<path d="M75 199 L61 202 M124 199 L139 202" stroke="#fff0b5" stroke-width="6" stroke-linecap="round"/><path d="M30 207 Q100 218 170 207" fill="none" stroke="#e4bd70" stroke-opacity=".35" stroke-width="2"/>
+</svg><div class="xf-loader-brand">XING FU</div><div class="xf-loader-caption xf-loader-dots">Getting everything ready</div></div></div>
 
 <header class="top"><div class="shell bar"><a class="brand" href="#home">XING FU</a><button class="hamb secondary" id="menuBtn" aria-label="Open menu">☰ MENU</button><nav class="nav" id="nav">
 <a href="#home" data-route="home">Home</a><a href="#explore" data-route="explore">Explore</a><a href="#categories" data-route="categories">Categories</a><a href="#provider" data-route="provider">Provider</a><a href="#customer" data-route="customer">Customer</a><a href="#messages" data-route="messages">Messages</a><a href="#account" data-route="account">Account</a><a href="#admin" data-route="admin">Admin</a>
@@ -115,6 +115,6 @@ db.auth.onAuthStateChange(()=>setTimeout(syncSession,0));await syncSession();rou
 if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{});
 </script>
 <script>
-(()=>{const loader=document.getElementById('xf-loader');if(!loader)return;const started=Date.now();const hide=()=>setTimeout(()=>loader.classList.add('xf-loaded'),Math.max(0,1450-(Date.now()-started)));if(document.readyState==='complete')hide();else window.addEventListener('load',hide,{once:true});setTimeout(()=>loader.classList.add('xf-loaded'),7000);})();
+(()=>{const loader=document.getElementById('xf-loader');const dancer=document.getElementById('xf-dancer');if(!loader||!dancer)return;const started=Date.now();const routines=['dance-1','dance-2','dance-3','dance-4','dance-5'];const choice=routines[Math.floor(Math.random()*routines.length)];dancer.classList.add(choice);const finish=()=>{const wait=Math.max(0,3200-(Date.now()-started));setTimeout(()=>loader.classList.add('xf-loaded'),wait)};if(document.readyState==='complete')finish();else window.addEventListener('load',finish,{once:true});setTimeout(()=>loader.classList.add('xf-loaded'),12000);})();
 </script>
 </body></html>
