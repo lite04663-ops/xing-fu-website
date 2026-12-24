@@ -16,16 +16,16 @@
 .xf-loader-inner{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;padding:24px}
 .xf-dancer{width:min(230px,58vw);height:auto;overflow:visible;filter:drop-shadow(0 0 22px #d5a84c77);transform-origin:50% 85%;animation:xf-bounce .48s ease-in-out infinite alternate}
 .xf-dancer .torso{transform-box:view-box;transform-origin:100px 100px;animation:xf-groove .8s ease-in-out infinite alternate}
-.xf-dancer .armL{transform-box:view-box;transform-origin:88px 66px;animation:xf-waveL .55s ease-in-out infinite alternate}
-.xf-dancer .armR{transform-box:view-box;transform-origin:112px 66px;animation:xf-waveR .62s ease-in-out infinite alternate}
-.xf-dancer .legL{transform-box:view-box;transform-origin:94px 145px;animation:xf-kickL .5s ease-in-out infinite alternate}
-.xf-dancer .legR{transform-box:view-box;transform-origin:106px 145px;animation:xf-kickR .5s ease-in-out infinite alternate}
+.xf-dancer .armL{transform-box:view-box;transform-origin:90px 57px;animation:xf-waveL .55s ease-in-out infinite alternate;will-change:transform}
+.xf-dancer .armR{transform-box:view-box;transform-origin:110px 57px;animation:xf-waveR .62s ease-in-out infinite alternate;will-change:transform}
+.xf-dancer .legL{transform-box:view-box;transform-origin:91px 151px;animation:xf-kickL .5s ease-in-out infinite alternate;will-change:transform}
+.xf-dancer .legR{transform-box:view-box;transform-origin:109px 151px;animation:xf-kickR .5s ease-in-out infinite alternate;will-change:transform}
 .xf-dancer .skirt{transform-box:view-box;transform-origin:100px 115px;animation:xf-skirt .45s ease-in-out infinite alternate}
 .xf-dancer .head{transform-box:view-box;transform-origin:100px 37px;animation:xf-head .7s ease-in-out infinite alternate}
 .xf-loader-brand{font:700 23px Georgia,serif;letter-spacing:5px;color:#e4bd70}
 .xf-loader-caption{font:12px system-ui,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#c9b88f}
 .xf-loader-dots:after{content:"";display:inline-block;width:22px;text-align:left;animation:xf-dots 1.2s steps(4,end) infinite}
-@keyframes xf-bounce{from{transform:translateY(0) rotate(-3deg)}to{transform:translateY(-13px) rotate(3deg)}}
+@keyframes xf-bounce{0%{transform:translateY(0) rotate(-7deg) scale(1)}25%{transform:translateY(-15px) rotate(7deg) scale(1.035)}50%{transform:translateY(-3px) rotate(-6deg) scale(.99)}75%{transform:translateY(-17px) rotate(6deg) scale(1.03)}100%{transform:translateY(0) rotate(-7deg) scale(1)}}
 @keyframes xf-groove{from{transform:rotate(-9deg) translateX(-3px)}to{transform:rotate(9deg) translateX(3px)}}
 @keyframes xf-waveL{from{transform:rotate(38deg)}to{transform:rotate(-70deg)}}
 @keyframes xf-waveR{from{transform:rotate(-38deg)}to{transform:rotate(72deg)}}
@@ -42,7 +42,7 @@
 @keyframes xf-flossL{from{transform:rotate(-75deg)}to{transform:rotate(65deg)}}@keyframes xf-flossR{from{transform:rotate(75deg)}to{transform:rotate(-65deg)}}
 @keyframes xf-step{from{transform:rotate(-38deg)}to{transform:rotate(38deg)}}@keyframes xf-salsa{from{transform:rotate(-16deg) translateX(-5px)}to{transform:rotate(16deg) translateX(5px)}}@keyframes xf-salsaArm{from{transform:rotate(-95deg)}to{transform:rotate(30deg)}}@keyframes xf-tap{from{transform:rotate(-22deg)}to{transform:rotate(45deg)}}@keyframes xf-spin{from{transform:rotate(-16deg)}to{transform:rotate(16deg)}}@keyframes xf-openClose{from{transform:rotate(-100deg)}to{transform:rotate(65deg)}}@keyframes xf-bop{from{transform:rotate(-12deg) translateY(3px)}to{transform:rotate(12deg) translateY(-4px)}}@keyframes xf-discoL{from{transform:rotate(-110deg)}to{transform:rotate(15deg)}}@keyframes xf-discoR{from{transform:rotate(110deg)}to{transform:rotate(-15deg)}}@keyframes xf-march{from{transform:rotate(-35deg)}to{transform:rotate(35deg)}}
 @keyframes xf-dots{0%{content:""}25%{content:"."}50%{content:".."}75%,100%{content:"..."}}
-@media(prefers-reduced-motion:reduce){.xf-dancer *,#xf-loader{animation:none!important;transition:none!important}}
+
 </style>
 </head>
 <body>
@@ -52,8 +52,8 @@
 <defs><linearGradient id="xfGold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0b5"/><stop offset=".48" stop-color="#e4bd70"/><stop offset="1" stop-color="#a8752d"/></linearGradient></defs>
 <g class="head"><circle cx="100" cy="35" r="14" fill="url(#xfGold)"/><path d="M87 31 Q88 13 103 18 Q117 20 114 37 Q107 27 96 28Z" fill="#3b2416"/></g>
 <g class="torso"><path d="M91 51 Q100 45 109 52 L116 108 Q100 119 84 108Z" fill="url(#xfGold)"/><path class="skirt" d="M86 99 Q100 107 114 99 Q130 133 153 157 Q123 174 100 155 Q77 174 47 157 Q71 133 86 99Z" fill="url(#xfGold)"/></g>
-<path class="armL" d="M90 57 Q75 65 66 89" fill="none" stroke="#f7df9b" stroke-width="10" stroke-linecap="round"/><path class="armR" d="M110 57 Q126 65 135 89" fill="none" stroke="#f7df9b" stroke-width="10" stroke-linecap="round"/>
-<path class="legL" d="M91 151 L76 198" fill="none" stroke="#e4bd70" stroke-width="11" stroke-linecap="round"/><path class="legR" d="M109 151 L124 198" fill="none" stroke="#e4bd70" stroke-width="11" stroke-linecap="round"/>
+<g class="armL"><path d="M90 57 Q75 65 66 89" fill="none" stroke="#f7df9b" stroke-width="10" stroke-linecap="round"/></g><g class="armR"><path d="M110 57 Q126 65 135 89" fill="none" stroke="#f7df9b" stroke-width="10" stroke-linecap="round"/></g>
+<g class="legL"><path d="M91 151 L76 198" fill="none" stroke="#e4bd70" stroke-width="11" stroke-linecap="round"/></g><g class="legR"><path d="M109 151 L124 198" fill="none" stroke="#e4bd70" stroke-width="11" stroke-linecap="round"/></g>
 <path d="M75 199 L61 202 M124 199 L139 202" stroke="#fff0b5" stroke-width="6" stroke-linecap="round"/><path d="M30 207 Q100 218 170 207" fill="none" stroke="#e4bd70" stroke-opacity=".35" stroke-width="2"/>
 </svg><div class="xf-loader-brand">XING FU</div><div class="xf-loader-caption xf-loader-dots">Getting everything ready</div></div></div>
 
