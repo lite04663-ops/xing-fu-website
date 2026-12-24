@@ -1,2 +1,1 @@
-# xing-fu-website
-Xing Fu — luxury private companionship information and booking enquiry website
+# Xing Fu website\n\nA responsive, single-page static website designed for GitHub Pages.\n\n## Publish\nGitHub repository Settings → Pages → Deploy from a branch → `main` → `/ (root)` → Save.\n\n## Customise\nEdit `index.html` to add a WhatsApp contact link and number in the Contact section. Keep personal information private unless you intend to publish it.\n\nThis is an informational website only; it has no booking backend or payment processing.
